@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="oa-prep.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore technology careers, understand apprenticeships and take your next step with ProApprentice.">
+  <meta name="theme-color" content="#08080B">
+  <title>ProApprentice | Your future. Your pathway.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="logo.png">
+  <script src="app.js" defer></script>
+  <script>window.PROAPPRENTICE_OA_CODE_RUNNER_URL = "/api/coding";</script>
+  <script src="oa-prep.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" data-page="home" aria-label="ProApprentice home">
+      <img src="logo-without-name.png" alt="ProApprentice" class="brand-logo">
+    </a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav id="mainNav" aria-label="Main navigation">
+      <button class="nav-link active" type="button" data-page="home">Home</button>
+      <button class="nav-link" type="button" data-page="careers">Explore Careers</button>
+      <button class="nav-link" type="button" data-page="assistant">AI Assistant</button>
+      <button class="nav-link" type="button" data-page="opportunities">Opportunities</button>
+      <button class="nav-link" type="button" data-page="team">Meet the Team</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page active home-page" id="page-home" aria-labelledby="home-title">
+      <section class="hero" aria-labelledby="home-title">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="eyebrow-mark"></span>A clearer route into tech</span>
+          <h1 id="home-title">Find your path <span>into technology.</span></h1>
+          <p>Explore careers, understand apprenticeship routes and build the confidence to take your next step.</p>
+          <div class="button-row">
+            <button class="btn btn-primary" type="button" data-page="careers">Explore careers <span aria-hidden="true">→</span></button>
+            <button class="btn btn-secondary" type="button" data-page="assistant">Ask Pathfinder</button>
+          </div>
+          <p class="hero-note">No experience needed to start exploring.</p>
+        </div>
+        <div class="hero-visual" aria-label="ProApprentice logo surrounded by animated orbital rings">
+          <div class="hero-orbit hero-orbit-one"></div>
+          <div class="hero-orbit hero-orbit-two"></div>
+          <div class="hero-orbit hero-orbit-three"></div>
+          <div class="hero-logo-orb"><img src="logo.png" alt="ProApprentice"></div>
+          <span class="orbit-label orbit-label-top">DISCOVER</span>
+          <span class="orbit-label orbit-label-bottom">GROW</span>
+        </div>
+      </section>
+
+      <section class="journey-section" aria-labelledby="journey-title">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">A simple place to start</span>
+            <h2 id="journey-title">Your next step, made clearer.</h2>
+          </div>
+          <p>Get from exploring possibilities to knowing what to do next.</p>
+        </div>
+        <div class="journey-grid">
+          <article class="journey-card">
+            <span class="journey-number">01</span><div class="journey-icon" aria-hidden="true">⌕</div>
+            <h3>Discover</h3>
+            <p>Explore technology roles, learn what they involve and find paths that interest you.</p>
+            <button class="text-link" type="button" data-page="careers">Explore careers →</button>
+          </article>
+          <article class="journey-card">
+            <span class="journey-number">02</span><div class="journey-icon" aria-hidden="true">↗</div>
+            <h3>Understand</h3>
+            <p>Make sense of apprenticeship levels, entry requirements and where to find opportunities.</p>
+            <button class="text-link" type="button" data-page="opportunities">Explore pathways →</button>
+          </article>
+          <article class="journey-card">
+            <span class="journey-number">03</span><div class="journey-icon" aria-hidden="true">✳</div>
+            <h3>Prepare</h3>
+            <p>Build useful skills, find learning resources and ask Pathfinder for guidance.</p>
+            <button class="text-link" type="button" data-page="assistant">Meet Pathfinder →</button>
+          </article>
+        </div>
+      </section>
+      <section class="mission-section" aria-labelledby="mission-title">
+        <div class="mission-image" data-reveal="image">
+          <img
+            src="mission.png"
+            alt="The ProApprentice mission"
+            class="mission-image-placeholder"
+          >
+        </div>
+        
+        <div class="mission-content" data-reveal="text">
+          <span class="eyebrow">Why we built this</span>
+          <h2 id="mission-title">Opportunity should be <span>easier to find.</span></h2>
+          <p class="mission-label">OUR MISSION</p>
+          <p class="mission-description">At ProApprentice, we believe that a lack of opportunity should never be mistaken for a lack of potential. Our mission is to make apprenticeships more accessible, inclusive and easier to navigate. Through career guidance, practical resources and skills development, we help young people discover opportunities that reflect their individual strengths, regardless of their background or experience.</p>
+          <div class="mission-divider"></div>
+          <p class="mission-tagline">From Apprentice to Pro — everyone's journey starts somewhere.</p>
+        </div>
+      </section>
+
+      <section class="home-cta" aria-labelledby="home-cta-title">
+        <div>
+          <span class="eyebrow">Start wherever you are</span>
+          <h2 id="home-cta-title">Not sure what comes next?</h2>
+          <p>Tell Pathfinder what you're interested in and explore a few possible routes.</p>
+        </div>
+        <button class="btn btn-primary" type="button" data-page="assistant">Talk to Pathfinder →</button>
+      </section>
+    </section>
+
+    <section class="page" id="page-careers" aria-labelledby="careers-title">
+      <div class="page-intro">
+        <span class="eyebrow">Find your direction</span>
+        <h1 id="careers-title">Discover your <span>technology career.</span></h1>
+        <p>Answer ten questions about your interests, preferences and the way you approach problems. Pathfinder will use your responses to suggest technology careers worth exploring.</p>
+      </div>
+
+      <div class="career-assessment" id="careerAssessment" aria-live="polite">
+        <div class="assessment-intro">
+          <span class="assessment-kicker">CAREER DISCOVERY</span>
+          <h2>Find a direction that feels right for you.</h2>
+          <p>There are many ways to build a career in technology. This short assessment is designed to help you explore the areas that may suit your interests.</p>
+          <ul class="assessment-intro-points">
+            <li>10 questions about your preferences</li>
+            <li>No technical knowledge required</li>
+            <li>Personalised career suggestions from Pathfinder</li>
+          </ul>
+          <button class="btn btn-primary" type="button" data-assessment-action="start">Start assessment <span aria-hidden="true">→</span></button>
+          <p class="assessment-footnote">There are no right or wrong answers. Choose what feels most like you.</p>
+        </div>
+      </div>
+
+      <p class="notice">Career suggestions are guidance for exploration, not a formal assessment of ability or a guarantee of career suitability.</p>
+    </section>
+
+    <section class="page" id="page-assistant" aria-labelledby="assistant-title">
+      <div class="page-intro">
+        <span class="eyebrow">Your guide to getting started</span>
+        <h1 id="assistant-title">Meet <span>Pathfinder</span></h1>
+        <p>Ask about careers, apprenticeships or skills. No question is too basic.</p>
+      </div>
+      <div class="chat-shell">
+        <div class="chat-top">
+          <div class="avatar" aria-hidden="true">✦</div>
+          <div><strong>Pathfinder</strong><small><span class="status-dot"></span><span id="chatConnectionStatus">AI assistant ready</span></small></div>
+          <span class="demo-label" id="chatMode">AI assistant</span>
+        </div>
+        <div class="chat-messages" id="chatMessages" aria-live="polite" aria-relevant="additions">
+          <div class="message bot-message">Hey! 👋 I’m Pathfinder. I can help you explore tech careers, understand apprenticeships and find skills to develop. What would you like to know?</div>
+        </div>
+        <div class="suggestions">
+          <button type="button" data-prompt="What does a software engineer do?">What does a software engineer do?</button>
+          <button type="button" data-prompt="How do apprenticeships work?">How do apprenticeships work?</button>
+          <button type="button" data-prompt="How can I start learning Python?">How can I start learning Python?</button>
+        </div>
+        <form id="chatForm" class="chat-input">
+          <input id="chatInput" name="message" maxlength="2000" placeholder="Ask Pathfinder a question…" autocomplete="off" aria-label="Your message" required>
+          <button class="btn btn-primary" type="submit">Send ↑</button>
+        </form>
+        <p class="chat-disclaimer">Pathfinder uses AI to provide general education and career guidance. Responses may be inaccurate or outdated, so verify important information with official sources. Avoid sharing sensitive personal details.</p>
+      </div>
+    </section>
+
+    <section class="page" id="page-opportunities" aria-labelledby="opportunities-title">
+      <div class="opportunities-page">
+        <header class="opportunities-header">
+          <div>
+            <span class="eyebrow">YOUR NEXT STEP STARTS HERE</span>
+            <h1 id="opportunities-title">Apprenticeship Opportunities</h1>
+            <p>Explore opportunities, prepare your applications and keep track of deadlines.</p>
+          </div>
+          <div class="opportunities-total"><span id="oppResultsCount">0</span><small>opportunities shown</small></div>
+        </header>
+        <div class="opportunity-filters">
+          <div class="opp-filter">
+            <label for="oppFilterStatus">Filter by My Status</label>
+            <select id="oppFilterStatus">
+              <option value="all">No filters applied</option>
+              <option value="not-started">Not started</option>
+              <option value="interested">Interested</option>
+              <option value="preparing">Preparing application</option>
+              <option value="applied">Applied</option>
+              <option value="assessment">Online assessment</option>
+              <option value="interview">Interview</option>
+              <option value="offer">Offer received</option>
+              <option value="unsuccessful">Unsuccessful</option>
+            </select>
+          </div>
+          <div class="opp-filter">
+            <label for="oppFilterOpen">Filter by Open Status</label>
+            <select id="oppFilterOpen">
+              <option value="all">No filter</option>
+              <option value="open">Open programmes only</option>
+              <option value="recent">Recently opened only</option>
+            </select>
+          </div>
+          <div class="opp-filter">
+            <label for="oppFilterCL">Filter by Cover Letter</label>
+            <select id="oppFilterCL">
+              <option value="all">No filter</option>
+              <option value="required">Cover letter required</option>
+              <option value="not-required">Cover letter not required</option>
+            </select>
+          </div>
+          <button class="opp-clear-filters" id="oppClearFilters" type="button">Clear filters</button>
+        </div>
+        <div class="opportunity-results-heading">
+          <div><h2>Available programmes</h2><p>Find and track apprenticeship and work experience opportunities.</p></div>
+          <input type="search" id="oppSearch" class="opp-search" placeholder="Search companies or roles..." aria-label="Search opportunities">
+        </div>
+        <div class="opportunity-list" id="opportunityCards"></div>
+        <div class="opp-no-results" id="oppNoResults" hidden>
+          <h3>No matching opportunities found</h3><p>Try changing your filters or clearing your search.</p>
+        </div>
+        <p class="opp-demo-note">Demo listings supplied for this project. Dates and requirements can change; verify every opportunity with the employer before applying.</p>
+      </div>
+    </section>
+
+    <section class="page" id="page-team" aria-labelledby="team-title">
+      <div class="page-intro">
+        <span class="eyebrow">The people behind the project</span>
+        <h1 id="team-title">Meet the <span>team</span></h1>
+        <p>We're exploring how technology can make career information easier to access.</p>
+      </div>
+      <div class="team-grid">
+        <button class="team-card team-card-trigger" type="button" data-team-member="ismail" aria-haspopup="dialog" aria-label="View Ismail's statement">
+          <span class="team-photo"><span class="team-photo-fallback">I</span><img src="ismail.jpeg" alt="" loading="lazy"></span>
+          <span class="team-card-name">Ismail</span><span class="team-card-role">Project Lead</span><span class="team-card-action">View statement →</span>
+        </button>
+        <button class="team-card team-card-trigger" type="button" data-team-member="mariam" aria-haspopup="dialog" aria-label="View Mariam's statement">
+          <span class="team-photo"><span class="team-photo-fallback">M</span><img src="mariam.jpg" alt="" loading="lazy"></span>
+          <span class="team-card-name">Mariam</span><span class="team-card-role">Project Member</span><span class="team-card-action">View statement →</span>
+        </button>
+        <button class="team-card team-card-trigger" type="button" data-team-member="yusra" aria-haspopup="dialog" aria-label="View Yusra's statement">
+          <span class="team-photo"><span class="team-photo-fallback">Y</span><img src="yusra.jpg" alt="" loading="lazy"></span>
+          <span class="team-card-name">Yusra</span><span class="team-card-role">Project Member</span><span class="team-card-action">View statement →</span>
+        </button>
+      </div>
+      <p class="team-note">Select a team member to read their statement.</p>
+      <dialog class="team-dialog" id="teamDialog" aria-labelledby="teamDialogName">
+        <div class="team-dialog-content">
+          <div class="team-dialog-photo" id="teamDialogPhotoFrame">
+            <span class="team-photo-fallback" id="teamDialogInitial"></span>
+            <img id="teamDialogPhoto" src="" alt="">
+          </div>
+          <div class="team-dialog-text">
+            <span class="eyebrow">Meet the team</span>
+            <h2 id="teamDialogName">Team member</h2>
+            <p id="teamDialogStatement"></p>
+          </div>
+          <button class="team-dialog-close" id="teamDialogClose" type="button" aria-label="Close statement"><span aria-hidden="true">×</span></button>
+        </div>
+      </dialog>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#home" data-page="home" aria-label="ProApprentice home"><img src="logo.png" alt="ProApprentice" class="brand-logo"></a>
+    <p>Explore. Learn. Take your next step.</p>
+    <small>Independent project concept. Not an official Accenture product.</small>
+  </footer>
+
+<!-- Accessibility: Text to Speech -->
+<div class="tts-widget">
+
+    <button
+      id="tts-toggle"
+      class="tts-toggle"
+      type="button"
+      aria-label="Open speech controls"
+      aria-expanded="false"
+      aria-controls="tts-panel"
+    >
+      <span aria-hidden="true">⚙</span>
+    </button>
+  
+    <div id="tts-panel" class="tts-panel" hidden>
+  
+      <div class="tts-panel-heading">
+        <strong>Accessibility</strong>
+        <span>Listen to this page</span>
+      </div>
+  
+      <button id="tts-start" type="button">
+        <span aria-hidden="true">▶</span>
+        Listen to this section
+      </button>
+  
+      <button id="tts-pause" type="button" disabled>
+        <span aria-hidden="true">Ⅱ</span>
+        Pause reading
+      </button>
+  
+      <button id="tts-resume" type="button" disabled>
+        <span aria-hidden="true">▶</span>
+        Resume reading
+      </button>
+  
+      <button id="tts-stop" type="button" disabled>
+        <span aria-hidden="true">■</span>
+        Stop reading
+      </button>
+  
+      <p id="tts-status" role="status" aria-live="polite">
+        Ready to read.
+      </p>
+  
+    </div>
+  </div>
+  
+ 
+</body>
+</html>
